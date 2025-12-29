@@ -29,7 +29,6 @@ body {
   font-family: Georgia, 'Times New Roman', Times, serif, Geneva !important;
 }
 
-
 .layout {
   min-height: 100vh;
 }
@@ -82,8 +81,6 @@ body {
 .cart > * + * {
   margin-top: 1rem;
 }
-
-/* Desktop Layout */
 
 @media (min-width: 1260px) {
   .layout {
